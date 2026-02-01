@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/valentine-react-app/static/css/main.1bc00679.css",
+    "main.js": "/valentine-react-app/static/js/main.2225bc31.js",
+    "index.html": "/valentine-react-app/index.html",
+    "main.1bc00679.css.map": "/valentine-react-app/static/css/main.1bc00679.css.map",
+    "main.2225bc31.js.map": "/valentine-react-app/static/js/main.2225bc31.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1bc00679.css",
+    "static/js/main.2225bc31.js"
+  ]
+}
